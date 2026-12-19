@@ -1,0 +1,32 @@
+{
+  "updatedAt": "2026-12-19T16:06:21.647Z",
+  "goalDownloads": 1000000,
+  "totalMinDownloads": 115,
+  "perApp": {
+    "arrow-maze": {
+      "packageId": "com.madmaxtech.arrowmaze",
+      "badge": "5+",
+      "minCount": 5
+    },
+    "water-sort-puzzle": {
+      "packageId": "com.madmaxtech.watersort",
+      "badge": "5+",
+      "minCount": 5
+    },
+    "trade-coach": {
+      "packageId": "com.tradecoach.simulator",
+      "badge": "100+",
+      "minCount": 100
+    },
+    "surya-panchang": {
+      "packageId": "com.madmaxtech.suryapanchang",
+      "badge": "5+",
+      "minCount": 5
+    },
+    "loopoff": {
+      "packageId": "com.habitzero.app",
+      "badge": "0+",
+      "minCount": 0
+    }
+  }
+}
