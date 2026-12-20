@@ -12,6 +12,7 @@ import {
   type StudioMood,
 } from './components/MorphingParticleCanvas';
 import { Navbar } from './components/Navbar';
+import { ReviewsStrip } from './components/ReviewsStrip';
 import { APPS, type AppItem } from './data/apps';
 import { useHashRoute } from './hooks/useHashRoute';
 import { usePlayStats } from './hooks/usePlayStats';
@@ -81,6 +82,7 @@ export default function App() {
             onPreviewApp={setPreviewApp}
             onOpenFeedback={openFeedback}
           />
+          <ReviewsStrip />
           <LegalDirectory onOpenLegal={navigate} />
         </main>
       )}

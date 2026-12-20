@@ -1,60 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Terms & Conditions – Trade Coach</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trade Coach - Market Simulator — Terms & Conditions | MadMax Tech</title>
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    html, body { width: 100%; overflow-x: hidden; }
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0f0f17; color: #e2e8f0; line-height: 1.75; }
-    .hero { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); padding: 60px 24px 40px; text-align: center; border-bottom: 1px solid rgba(129,122,209,0.2); }
-    .logo { font-size: 40px; margin-bottom: 12px; }
-    .hero h1 { font-size: clamp(28px, 5vw, 42px); font-weight: 800; color: #fff; letter-spacing: -0.5px; }
-    .hero p { color: #94a3b8; margin-top: 10px; font-size: 15px; }
-    .badge { display: inline-block; background: rgba(129,122,209,0.15); border: 1px solid rgba(129,122,209,0.3); color: #a89cd6; padding: 4px 14px; border-radius: 20px; font-size: 12px; font-weight: 600; margin-bottom: 18px; letter-spacing: 0.5px; text-transform: uppercase; }
-    .container { max-width: 780px; margin: 0 auto; padding: 40px 24px 80px; }
-    .toc { background: rgba(129,122,209,0.08); border: 1px solid rgba(129,122,209,0.15); border-radius: 16px; padding: 24px 28px; margin-bottom: 40px; }
-    .toc h3 { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #817ad1; margin-bottom: 12px; }
-    .toc ol { padding-left: 20px; }
-    .toc li { margin: 6px 0; }
-    .toc a { color: #a89cd6; text-decoration: none; font-size: 14px; }
-    .toc a:hover { color: #fff; text-decoration: underline; }
-    section { margin-bottom: 44px; scroll-margin-top: 24px; }
-    h2 { font-size: 22px; font-weight: 800; color: #fff; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.07); display: flex; align-items: center; gap: 10px; }
-    h2 .num { width: 32px; height: 32px; background: linear-gradient(135deg, #817ad1, #5b54a8); border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: #fff; flex-shrink: 0; }
-    p { color: #94a3b8; margin-bottom: 14px; font-size: 15px; }
-    ul, ol { color: #94a3b8; padding-left: 22px; margin-bottom: 14px; }
-    li { margin: 6px 0; font-size: 15px; }
-    .highlight { background: rgba(0,216,173,0.06); border: 1px solid rgba(0,216,173,0.15); border-left: 3px solid #00d8ad; border-radius: 0 12px 12px 0; padding: 16px 20px; margin: 20px 0; }
-    .highlight p { color: #7de8d0; margin: 0; font-size: 14px; }
-    .warn { background: rgba(239,68,68,0.06); border: 1px solid rgba(239,68,68,0.2); border-left: 3px solid #ef4444; border-radius: 0 12px 12px 0; padding: 16px 20px; margin: 20px 0; }
-    .warn p { color: #fca5a5; margin: 0; font-size: 14px; }
-    .contact-box { background: rgba(129,122,209,0.08); border: 1px solid rgba(129,122,209,0.2); border-radius: 16px; padding: 28px; text-align: center; margin-top: 20px; }
-    .contact-box h3 { color: #fff; font-size: 18px; font-weight: 700; margin-bottom: 8px; }
-    .contact-box p { color: #94a3b8; font-size: 14px; margin-bottom: 0; }
-    .contact-box a { color: #817ad1; font-weight: 600; text-decoration: none; }
-    footer { text-align: center; padding: 30px 24px; border-top: 1px solid rgba(255,255,255,0.06); color: #475569; font-size: 13px; }
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f7f8fc;
+      color: #0f172a;
+      line-height: 1.7;
+      padding: 32px 16px 64px;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 24px; flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      text-decoration: none; color: #0f172a; font-weight: 600; font-size: 16px;
+    }
+    .brand img { height: 28px; border-radius: 6px; }
+    .back {
+      font-size: 13px; color: #1b2f7a; text-decoration: none;
+      border: 1px solid #cbd5e1; background: #fff; padding: 6px 14px; border-radius: 999px;
+    }
+    .card {
+      background: #ffffff; border: 1px solid #e2e8f0; border-radius: 20px;
+      padding: 32px 28px; box-shadow: 0 4px 24px rgba(15, 23, 42, 0.04);
+    }
+    .meta { font-size: 13px; color: #64748b; margin: 0 0 6px; }
+    .doc-title { font-size: 28px; line-height: 1.2; margin: 0 0 18px; letter-spacing: -0.02em; color: #0f172a; }
+    .tabs { display: flex; gap: 8px; margin-bottom: 28px; flex-wrap: wrap; }
+    .tab {
+      font-size: 13px; padding: 6px 14px; border-radius: 999px; text-decoration: none;
+      border: 1px solid #cbd5e1; color: #334155; background: #fff;
+    }
+    .tab.active { background: #1b2f7a; color: #fff; border-color: #1b2f7a; }
+    .legal-body h1, .legal-body h2, .legal-body h3 { color: #0f172a; margin-top: 24px; margin-bottom: 8px; }
+    .legal-body p, .legal-body li { color: #475569; font-size: 15px; }
+    .legal-body a { color: #1b2f7a; }
+    .footer { margin-top: 24px; font-size: 13px; color: #64748b; text-align: center; }
   </style>
 </head>
 <body>
-
-<script>
-  // Auto-resize iframe height for Google Sites embed
-  function reportHeight() {
-    var h = document.body.scrollHeight || document.documentElement.scrollHeight;
-    window.parent.postMessage({ type: 'setHeight', height: h }, '*');
-  }
-  window.addEventListener('load', function() {
-    reportHeight();
-    // Poll for dynamic content changes
-    setInterval(reportHeight, 500);
-  });
-  window.addEventListener('resize', reportHeight);
-</script>
-
-<div class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="../../">
+        <img src="../../madmax-logo.png" alt="MadMax Tech" />
+        <span>MadMax Tech®</span>
+      </a>
+      <a class="back" href="../../">← Back to Portfolio</a>
+    </div>
+    <div class="card">
+      <p class="meta">MadMax Tech · Finance & Sim</p>
+      <h1 class="doc-title">Trade Coach - Market Simulator — Terms & Conditions</h1>
+      <div class="tabs">
+        <a class="tab " href="./privacy.html">Privacy Policy</a>
+        <a class="tab active" href="./terms.html">Terms &amp; Conditions</a>
+      </div>
+      <div class="legal-body">
+        <div class="hero">
   <div class="logo">📋</div>
   <div class="badge">Legal Document</div>
   <h1>Terms &amp; Conditions</h1>
@@ -189,7 +199,7 @@
       <li>Fraudulent or illegal activity</li>
       <li>Abuse of the service or other users</li>
     </ul>
-    <p>Upon termination, your right to use the App ceases immediately. You may request deletion of your account data by contacting us at tradecoachsupport@gmail.com.</p>
+    <p>Upon termination, your right to use the App ceases immediately. You may request deletion of your account data by contacting us at madmaxtech.support@gmail.com.</p>
   </section>
 
   <section id="t11">
@@ -209,7 +219,7 @@
     <p>If you have any questions, concerns, or feedback about these Terms and Conditions, please reach out to us:</p>
     <div class="contact-box">
       <h3>Trade Coach Support</h3>
-      <p>📧 <a href="mailto:tradecoachsupport@gmail.com">tradecoachsupport@gmail.com</a></p>
+      <p>📧 <a href="mailto:madmaxtech.support@gmail.com">madmaxtech.support@gmail.com</a></p>
       <p style="margin-top: 8px; font-size: 13px;">We aim to respond within 48 hours on working days.</p>
     </div>
   </section>
@@ -219,6 +229,9 @@
 <footer>
   <p>© 2026 Trade Coach. All rights reserved. &nbsp;|&nbsp; <a href="https://sites.google.com/view/tradecoach-privacy" style="color:#817ad1;">Privacy Policy</a></p>
 </footer>
-
+      </div>
+    </div>
+    <p class="footer">© 2026 MadMax Tech. Support: <a href="mailto:madmaxtech.support@gmail.com">madmaxtech.support@gmail.com</a></p>
+  </div>
 </body>
 </html>

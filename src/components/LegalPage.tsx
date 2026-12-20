@@ -86,7 +86,7 @@ export function LegalPage({ slug, doc, onNavigate, onBackHome }: LegalPageProps)
         {/* App Switcher Strip */}
         <div className="no-print mb-8 pb-6 border-b border-slate-200">
           <p className="text-[11px] uppercase tracking-[0.18em] text-slate-400 font-medium mb-3">
-            Switch App ({APPS.length} hosted in this repo)
+            Select {STUDIO.name} App ({APPS.length})
           </p>
           <div className="flex flex-wrap gap-2">
             {APPS.map((item, idx) => {
@@ -183,7 +183,7 @@ export function LegalPage({ slug, doc, onNavigate, onBackHome }: LegalPageProps)
             </div>
           </header>
 
-          {/* Official Embedded Legal HTML Document (or fallback structured sections for new apps) */}
+          {/* Official Restored Legal HTML Document (or fallback structured sections for new apps) */}
           {staticPath ? (
             <div className="rounded-xl border border-slate-200 overflow-hidden bg-white">
               <iframe
@@ -194,7 +194,7 @@ export function LegalPage({ slug, doc, onNavigate, onBackHome }: LegalPageProps)
               />
             </div>
           ) : (
-            <article className="space-y-8">
+            <article className="space-y-8 pt-2">
               {sections.map((section) => (
                 <section key={section.heading} className="space-y-3">
                   <h2

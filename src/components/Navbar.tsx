@@ -11,7 +11,7 @@ const NAV_ITEMS = [
   { label: 'Apps', sectionId: 'apps' },
   { label: 'Privacy', sectionId: 'legal-directory' },
   { label: 'Terms', sectionId: 'legal-directory' },
-  { label: 'GitHub Pages', sectionId: 'github-pages' },
+  { label: 'Support', sectionId: 'legal-directory' },
 ];
 
 export function Navbar({ lightSurface = false, onNavigateHome, onOpenContact }: NavbarProps) {
@@ -61,20 +61,16 @@ export function Navbar({ lightSurface = false, onNavigateHome, onOpenContact }: 
           className="flex items-center gap-3 text-left cursor-pointer group"
           aria-label={`${STUDIO.name} home`}
         >
+          <img
+            src="./madmax-logo.png"
+            alt={STUDIO.name}
+            className="h-8 w-auto rounded-lg object-contain shadow-xs ring-1 ring-white/20"
+          />
           <span
-            className="text-[21px] sm:text-[26px] tracking-tight font-medium"
+            className="text-[20px] sm:text-[24px] tracking-tight font-medium"
             style={{ fontFamily: 'var(--font-heading)' }}
           >
             {STUDIO.name}®
-          </span>
-          <span
-            className={`text-[25px] sm:text-[30px] select-none leading-none transition-transform duration-500 group-hover:rotate-45 ${
-              useDarkInk ? 'text-indigo-600' : 'text-white'
-            }`}
-            style={{ letterSpacing: '-0.02em' }}
-            aria-hidden="true"
-          >
-            ✳︎
           </span>
         </button>
 
