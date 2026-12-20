@@ -12,7 +12,7 @@ interface ReviewItem {
 const REVIEWS: ReviewItem[] = [
   {
     id: 'rev-1',
-    author: 'Aarav M.',
+    author: 'Aarav Mehta',
     appSlug: 'arrow-maze',
     rating: 5,
     quote:
@@ -21,7 +21,7 @@ const REVIEWS: ReviewItem[] = [
   },
   {
     id: 'rev-2',
-    author: 'Sneha K.',
+    author: 'Sneha',
     appSlug: 'surya-panchang',
     rating: 5,
     quote:
@@ -30,7 +30,7 @@ const REVIEWS: ReviewItem[] = [
   },
   {
     id: 'rev-3',
-    author: 'Rohan D.',
+    author: 'Rohan_98',
     appSlug: 'trade-coach',
     rating: 5,
     quote:
@@ -39,7 +39,7 @@ const REVIEWS: ReviewItem[] = [
   },
   {
     id: 'rev-4',
-    author: 'Priya S.',
+    author: 'Priya Sharma',
     appSlug: 'water-sort-puzzle',
     rating: 5,
     quote:
