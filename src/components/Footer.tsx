@@ -16,12 +16,8 @@ export function Footer({ onOpenLegal, onNavigateHome }: FooterProps) {
             className="flex items-center gap-3 text-[22px] text-white font-medium tracking-tight mb-3 cursor-pointer"
             style={{ fontFamily: 'var(--font-heading)' }}
           >
-            <img
-              src="./madmax-logo.png"
-              alt={STUDIO.name}
-              className="h-8 w-auto rounded-lg object-contain ring-1 ring-white/20"
-            />
             <span>{STUDIO.name}®</span>
+            <span className="text-sky-300" aria-hidden="true">✳︎</span>
           </button>
           <p className="text-[14px] text-indigo-200/80 max-w-sm leading-relaxed mb-4">
             Independent Android studio crafting clever puzzle games, market simulators, and
