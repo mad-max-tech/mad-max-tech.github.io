@@ -47,8 +47,8 @@ const SOURCES = [
     slug: 'oneeiq',
     name: 'OneeIQ: Daily Brain Trainer',
     category: 'Brain Training Game',
-    privacy: 'D:\\Android Apps\\yt game clone\\OneeIQ\\public\\privacy-policy.html',
-    terms: null,
+    privacy: 'D:\\Android Apps\\yt game clone\\OneeIQ\\playstore-assets\\legal\\privacy-policy.html',
+    terms: 'D:\\Android Apps\\yt game clone\\OneeIQ\\playstore-assets\\legal\\terms-and-conditions.html',
   },
 ];
 

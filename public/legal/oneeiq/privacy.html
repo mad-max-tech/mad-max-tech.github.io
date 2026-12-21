@@ -64,64 +64,76 @@
         <a class="tab " href="./terms.html">Terms &amp; Conditions</a>
       </div>
       <div class="legal-body">
-        <h1>Privacy Policy — OneeIQ: Daily Brain Trainer</h1>
-    <p class="meta">Effective Date: 2026</p>
+        <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>App:</strong> OneeIQ Pro: Brain Trainer<br />
+      <strong>Effective Date:</strong> December 20, 2026<br />
+      <strong>Policy Version:</strong> 1.0.0
+    </p>
 
-    <div class="card">
-      <h2>1. On-Device Gameplay Storage</h2>
-      <p>
-        OneeIQ does not require an account, sign-in, email address, phone number, or
-        cloud upload. Your optional nickname, high scores, daily streaks, solve speeds,
-        reminder preferences, and audio/haptic settings are stored locally on your device.
-        You can permanently erase all local data at any time inside the app via
-        <strong>Settings &rarr; Reset All Progress</strong>.
-      </p>
+    <p>
+      This Privacy Policy explains how <strong>OneeIQ Pro: Brain Trainer</strong> ("we", "our", or "the App") handles your information when you use our mobile application on Android or web.
+    </p>
 
-      <h2>2. Advertising (Google AdMob)</h2>
-      <p>
-        To keep all 40 cognitive &amp; sensory mini-games free to play, OneeIQ integrates Google AdMob.
-        Based on your consent choice:
-      </p>
-      <ul>
-        <li>
-          <strong>Personalized Ads:</strong> Google AdMob may process your Android
-          Advertising ID, coarse location, and ad interaction metrics to show relevant ads.
-        </li>
-        <li>
-          <strong>Non-Personalized Ads (NPA):</strong> Google AdMob serves contextual ads
-          without personal ad profiling (using limited technical signals only for fraud
-          prevention, frequency capping, and reporting).
-        </li>
-      </ul>
+    <h2>1. Information Stored Locally on Your Device</h2>
+    <p>
+      OneeIQ Pro: Brain Trainer is designed with a <strong>local-first</strong> architecture. We do not require account registration or store your personal game scores on our own servers. The following data is stored locally on your device using browser/app local storage (<code>oneeiq_save_v1</code> and <code>oneeiq_consent_v1</code>):
+    </p>
+    <ul>
+      <li>Game high scores, solve speeds, daily streaks, and Radar IQ cognitive profile metrics.</li>
+      <li>Onboarding preferences (such as your selected daily pace and training goals).</li>
+      <li>Your consent preferences (ad personalization choice, age-gate status, and diagnostics toggle).</li>
+    </ul>
+    <p>You can clear all locally stored data at any time from the App's Settings or by clearing the App's storage in your Android device settings.</p>
 
-      <h2>3. Children's Privacy (COPPA &amp; Google Play Families)</h2>
-      <p>
-        Users who indicate they are under 13 are automatically placed in Child-Directed
-        mode. Personalized advertising and optional diagnostics are locked off, and only
-        age-appropriate non-personalized ads may be requested.
-      </p>
+    <h2>2. Advertising &amp; Google AdMob</h2>
+    <p>
+      The App uses <strong>Google AdMob</strong> (<code>@capacitor-community/admob</code>) to display banner, interstitial, native, and optional rewarded ads. Depending on your consent choices and region (e.g., GDPR / CCPA):
+    </p>
+    <ul>
+      <li><strong>Personalized Ads:</strong> If you opt in, Google AdMob may collect and use device identifiers (such as the Android Advertising ID), IP address, and ad interaction data to show relevant ads.</li>
+      <li><strong>Non-Personalized Ads:</strong> If you decline personalized ads or are under 13, the App requests non-personalized ads only.</li>
+      <li>For more information on how Google uses data from apps that use its services, please visit <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's Privacy &amp; Terms</a>.</li>
+    </ul>
 
-      <h2>4. Managing or Revoking Consent (GDPR / CCPA)</h2>
-      <p>
-        You may update or withdraw your advertising consent at any time by opening
-        <strong>Settings &rarr; Privacy &amp; Ad Consent</strong> inside OneeIQ. You can
-        also reset or delete your Android Advertising ID in your device's Google Settings.
-      </p>
+    <h2>3. Children's Privacy (COPPA &amp; Google Play Families Policy)</h2>
+    <p>
+      OneeIQ Pro: Brain Trainer includes an age-gate consent flow. If a user indicates they are <strong>under 13 years of age</strong>:
+    </p>
+    <ul>
+      <li>Personalized advertising is strictly disabled (locked to non-personalized, child-directed ads).</li>
+      <li>Optional anonymous performance diagnostics are disabled.</li>
+      <li>We do not knowingly collect personal information from children under 13.</li>
+    </ul>
 
-      <h2>5. Recreational &amp; Non-Medical Disclaimer</h2>
-      <p>
-        OneeIQ provides recreational brain-training games and informational estimates
-        (Brain Score, Brain Age, Estimated IQ) for entertainment and self-tracking only.
-        It is not a medical device or clinical diagnostic tool.
-      </p>
+    <h2>4. Local Notifications</h2>
+    <p>
+      If you enable daily training reminders, the App uses <strong>Capacitor Local Notifications</strong> (<code>@capacitor/local-notifications</code>) to schedule reminders directly on your device. No notification tokens or personal data are transmitted to external push servers.
+    </p>
 
-      <h2>6. Contact Us</h2>
-      <p>
-        If you have questions about this Privacy Policy, contact us at:
-        <strong>support@oneeiq.app</strong> (replace with your active developer support
-        email before publishing).
-      </p>
-    </div>
+    <h2>5. Third-Party Services</h2>
+    <p>The App integrates the following third-party SDKs:</p>
+    <ul>
+      <li><strong>Google AdMob:</strong> Advertising delivery and measurement.</li>
+      <li><strong>Capacitor (Ionic):</strong> Native Android runtime bridge for local storage and local notifications.</li>
+    </ul>
+
+    <h2>6. Data Security &amp; Retention</h2>
+    <p>
+      Because your gameplay and profile data remain on your device, you retain full control over them. Uninstalling the App or clearing App data removes all locally stored progress.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. When the policy version changes, the App will prompt you to review and confirm your consent preferences.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact us via our GitHub repository or support email listed on the Google Play Store listing.
+    </p>
+  </div>
       </div>
     </div>
     <p class="footer">© 2026 MadMax Tech. Support: <a href="mailto:madmaxtech.support@gmail.com">madmaxtech.support@gmail.com</a></p>
