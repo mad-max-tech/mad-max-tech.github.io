@@ -50,6 +50,13 @@ const SOURCES = [
     privacy: 'D:\\Android Apps\\yt game clone\\OneeIQ\\playstore-assets\\legal\\privacy-policy.html',
     terms: 'D:\\Android Apps\\yt game clone\\OneeIQ\\playstore-assets\\legal\\terms-and-conditions.html',
   },
+  {
+    slug: 'koradocs',
+    name: 'KoraDocs: PDF & Document Scanner',
+    category: 'Productivity & Tools',
+    privacy: 'D:\\Android Apps\\yt game clone\\KoraDocs\\Koradocs-main\\playstore-assets\\legal\\privacy-policy.html',
+    terms: 'D:\\Android Apps\\yt game clone\\KoraDocs\\Koradocs-main\\playstore-assets\\legal\\terms-and-conditions.html',
+  },
 ];
 
 function extractInnerContent(html) {

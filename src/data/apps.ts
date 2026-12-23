@@ -327,6 +327,20 @@ export const UPCOMING_APPS: UpcomingApp[] = [
     iconSrc: './apps/oneeiq/icon.png',
     staticPrivacyPath: './legal/oneeiq/privacy.html',
   },
+  {
+    id: 'koradocs',
+    slug: 'koradocs',
+    name: 'KoraDocs: PDF & Document Scanner',
+    category: 'Productivity & Tools',
+    status: 'Ready to Ship',
+    description:
+      'Clean mobile document & PDF scanner built for fast everyday scanning, organizing, and sharing.',
+    highlights: ['Fast mobile PDF scanning', 'Clean document organization', 'Privacy-first local handling'],
+    gradient: ['#dc2626', '#f97316'],
+    iconKey: 'spark',
+    iconSrc: './apps/koradocs/icon.png',
+    staticPrivacyPath: './legal/koradocs/privacy.html',
+  },
 ];
 
 export function formatAppNumber(index: number): string {
