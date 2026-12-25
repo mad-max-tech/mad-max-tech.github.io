@@ -64,6 +64,13 @@ const SOURCES = [
     privacy: 'D:\\Android Apps\\yt game clone\\Balance the Impossible\\docs\\privacy.html',
     terms: 'D:\\Android Apps\\yt game clone\\Balance the Impossible\\docs\\terms.html',
   },
+  {
+    slug: 'kitescan',
+    name: 'KiteScan: PDF Scanner & OCR',
+    category: 'Productivity & Tools',
+    privacy: 'D:\\Android Apps\\yt game clone\\PDF Scanner App\\KiteScan\\docs\\privacy-policy.html',
+    terms: 'D:\\Android Apps\\yt game clone\\PDF Scanner App\\KiteScan\\docs\\terms.html',
+  },
 ];
 
 function extractInnerContent(html) {

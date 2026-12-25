@@ -11,6 +11,7 @@ const APPS = [
   { slug: 'trade-coach', packageId: 'com.tradecoach.simulator' },
   { slug: 'surya-panchang', packageId: 'com.madmaxtech.suryapanchang' },
   { slug: 'loopoff', packageId: 'com.habitzero.app' },
+  { slug: 'koradocs', packageId: 'com.madmaxtech.koradocs' },
 ];
 
 function parseDownloadsToNumber(label) {

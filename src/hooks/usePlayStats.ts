@@ -23,6 +23,7 @@ const FALLBACK_STATS: PlayStatsPayload = {
     'trade-coach': { packageId: 'com.tradecoach.simulator', badge: '100+', minCount: 100 },
     'surya-panchang': { packageId: 'com.madmaxtech.suryapanchang', badge: '5+', minCount: 5 },
     loopoff: { packageId: 'com.habitzero.app', badge: 'New', minCount: 0 },
+    koradocs: { packageId: 'com.madmaxtech.koradocs', badge: 'New', minCount: 0 },
   },
 };
 

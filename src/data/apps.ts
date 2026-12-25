@@ -283,6 +283,39 @@ export const APPS: AppItem[] = [
     ),
     termsAndConditions: createTermsSections('LoopOff: Break Bad Habits'),
   },
+  {
+    id: 'koradocs',
+    slug: 'koradocs',
+    name: 'KoraDocs: PDF & Document Scanner',
+    shortName: 'KoraDocs',
+    category: 'Productivity & Tools',
+    platforms: ['Android'],
+    version: '1.0.0',
+    tagline: 'Fast mobile PDF & document scanner built for everyday clarity.',
+    description:
+      'Clean mobile document & PDF scanner built for fast everyday scanning, organizing, and sharing with privacy-first local handling.',
+    highlights: [
+      'Fast mobile PDF scanning',
+      'Clean document organization',
+      'Privacy-first local handling',
+    ],
+    gradient: ['#dc2626', '#f97316'],
+    particleColors: ['#f87171', '#fb923c', '#ffffff'],
+    iconKey: 'spark',
+    iconSrc: './apps/koradocs/icon.png',
+    screenshots: [],
+    playStoreUrl:
+      'https://play.google.com/store/apps/details?id=com.madmaxtech.koradocs&pcampaignid=web_share',
+    staticPrivacyPath: './legal/koradocs/privacy.html',
+    staticTermsPath: './legal/koradocs/terms.html',
+    lastUpdated: 'December 2026',
+    privacyPolicy: createPrivacySections(
+      'KoraDocs: PDF & Document Scanner',
+      'KoraDocs processes and organizes your scanned documents locally on your device.',
+      'Optional Camera and Storage permissions are used only to scan and save your PDF documents.'
+    ),
+    termsAndConditions: createTermsSections('KoraDocs: PDF & Document Scanner'),
+  },
 ];
 
 export interface UpcomingApp {
@@ -312,6 +345,7 @@ export const UPCOMING_APPS: UpcomingApp[] = [
     highlights: ['Instant camera-to-PDF scans', 'Smart on-device OCR text copy', 'Clean native Material 3 UI'],
     gradient: ['#2563eb', '#06b6d4'],
     iconKey: 'spark',
+    staticPrivacyPath: './legal/kitescan/privacy.html',
   },
   {
     id: 'oneeiq',
@@ -326,20 +360,6 @@ export const UPCOMING_APPS: UpcomingApp[] = [
     iconKey: 'spark',
     iconSrc: './apps/oneeiq/icon.png',
     staticPrivacyPath: './legal/oneeiq/privacy.html',
-  },
-  {
-    id: 'koradocs',
-    slug: 'koradocs',
-    name: 'KoraDocs: PDF & Document Scanner',
-    category: 'Productivity & Tools',
-    status: 'Ready to Ship',
-    description:
-      'Clean mobile document & PDF scanner built for fast everyday scanning, organizing, and sharing.',
-    highlights: ['Fast mobile PDF scanning', 'Clean document organization', 'Privacy-first local handling'],
-    gradient: ['#dc2626', '#f97316'],
-    iconKey: 'spark',
-    iconSrc: './apps/koradocs/icon.png',
-    staticPrivacyPath: './legal/koradocs/privacy.html',
   },
   {
     id: 'balance-the-impossible',
