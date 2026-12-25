@@ -341,6 +341,20 @@ export const UPCOMING_APPS: UpcomingApp[] = [
     iconSrc: './apps/koradocs/icon.png',
     staticPrivacyPath: './legal/koradocs/privacy.html',
   },
+  {
+    id: 'balance-the-impossible',
+    slug: 'balance-the-impossible',
+    name: 'Balance the Impossible',
+    category: 'Arcade & Physics Game',
+    status: 'Ready to Ship',
+    description:
+      'Precision physics-balancing arcade game built to test your focus, timing, and steady hand.',
+    highlights: ['Physics-based balance challenges', 'Quick retry arcade flow', 'Offline play anytime'],
+    gradient: ['#f59e0b', '#ef4444'],
+    iconKey: 'spark',
+    iconSrc: './apps/balance-the-impossible/icon.png',
+    staticPrivacyPath: './legal/balance-the-impossible/privacy.html',
+  },
 ];
 
 export function formatAppNumber(index: number): string {

@@ -57,6 +57,13 @@ const SOURCES = [
     privacy: 'D:\\Android Apps\\yt game clone\\KoraDocs\\Koradocs-main\\playstore-assets\\legal\\privacy-policy.html',
     terms: 'D:\\Android Apps\\yt game clone\\KoraDocs\\Koradocs-main\\playstore-assets\\legal\\terms-and-conditions.html',
   },
+  {
+    slug: 'balance-the-impossible',
+    name: 'Balance the Impossible',
+    category: 'Arcade & Physics Game',
+    privacy: 'D:\\Android Apps\\yt game clone\\Balance the Impossible\\docs\\privacy.html',
+    terms: 'D:\\Android Apps\\yt game clone\\Balance the Impossible\\docs\\terms.html',
+  },
 ];
 
 function extractInnerContent(html) {
