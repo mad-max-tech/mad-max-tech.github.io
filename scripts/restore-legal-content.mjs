@@ -71,6 +71,13 @@ const SOURCES = [
     privacy: 'D:\\Android Apps\\yt game clone\\PDF Scanner App\\KiteScan\\docs\\privacy-policy.html',
     terms: 'D:\\Android Apps\\yt game clone\\PDF Scanner App\\KiteScan\\docs\\terms.html',
   },
+  {
+    slug: 'wood-screw',
+    name: 'Wood Screw Puzzle',
+    category: 'Puzzle Game',
+    privacy: 'D:\\Android Apps\\yt game clone\\Wood Screw Game\\docs\\privacy-policy.html',
+    terms: 'D:\\Android Apps\\yt game clone\\Wood Screw Game\\docs\\terms-of-service.html',
+  },
 ];
 
 function extractInnerContent(html) {

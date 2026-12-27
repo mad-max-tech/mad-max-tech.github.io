@@ -375,6 +375,20 @@ export const UPCOMING_APPS: UpcomingApp[] = [
     iconSrc: './apps/balance-the-impossible/icon.png',
     staticPrivacyPath: './legal/balance-the-impossible/privacy.html',
   },
+  {
+    id: 'wood-screw',
+    slug: 'wood-screw',
+    name: 'Wood Screw Puzzle',
+    category: 'Puzzle Game',
+    status: 'Ready to Ship',
+    description:
+      'Tactile wooden nut-and-bolt logic puzzle game with satisfying unscrewing physics and clever board layouts.',
+    highlights: ['Tactile wood & screw physics', 'Brain-teasing board levels', 'Smooth offline play'],
+    gradient: ['#d97706', '#92400e'],
+    iconKey: 'spark',
+    iconSrc: './apps/wood-screw/icon.png',
+    staticPrivacyPath: './legal/wood-screw/privacy.html',
+  },
 ];
 
 export function formatAppNumber(index: number): string {
